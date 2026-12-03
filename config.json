@@ -1,13 +1,13 @@
 {
     "_comment": "Cloudflare IP 优选工具配置文件 - 请根据需求修改下方参数",
 
-    "USE_GLOBAL_MODE": true,
+    "USE_GLOBAL_MODE": false,
     "_comment_USE_GLOBAL_MODE": "true=全局最优N个；false=每个国家最优N个",
 
     "GLOBAL_TOP_N": 15,
     "_comment_GLOBAL_TOP_N": "全局模式下最终保留的节点数量",
 
-    "PER_COUNTRY_TOP_N": 1,
+    "PER_COUNTRY_TOP_N": 3,
     "_comment_PER_COUNTRY_TOP_N": "分国家模式下每个国家保留的节点数量",
 
     "BANDWIDTH_CANDIDATES": 300,
