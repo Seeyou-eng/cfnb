@@ -49,7 +49,7 @@
     "PRE_FILTER_PORTS": [443],
     "_comment_PRE_FILTER_PORTS": "TCP 测试前允许的端口列表（可多端口）",
 
-    "ENABLE_WXPUSHER": true,
+    "ENABLE_WXPUSHER": false,
     "_comment_ENABLE_WXPUSHER": "是否启用 WxPusher 微信通知",
 
     "WXPUSHER_APP_TOKEN": "your_app_token_here",
@@ -238,22 +238,22 @@
     "SPEED_WEIGHT": 3.0,
     "_comment_SPEED_WEIGHT": "带宽在综合排序中的权重（越大越看重带宽）",
 
-    "IP_CALIBRATION_CONCURRENCY": 300,
+    "IP_CALIBRATION_CONCURRENCY": 100,
     "_comment_IP_CALIBRATION_CONCURRENCY": "地区校准的并发查询数（根据 token 数量调整）",
 
-    "MAX_WORKERS": 300,
+    "MAX_WORKERS": 100,
     "_comment_MAX_WORKERS": "TCP 并发测试的最大协程数",
 
-    "AVAILABILITY_WORKERS": 300,
+    "AVAILABILITY_WORKERS": 50,
     "_comment_AVAILABILITY_WORKERS": "反代验证的并发协程数（开启延迟排序时建议降到 32~50，避免并发排队污染延迟样本）",
 
-    "FALLBACK_WORKERS": 300,
+    "FALLBACK_WORKERS": 100,
     "_comment_FALLBACK_WORKERS": "备用国家查询的并发协程数（当标签无法识别时通过反代验证查询）",
 
     "BANDWIDTH_WORKERS": 3,
     "_comment_BANDWIDTH_WORKERS": "带宽测速的并发协程数",
 
-    "IP_RISK_WORKERS": 300,
+    "IP_RISK_WORKERS": 100,
     "_comment_IP_RISK_WORKERS": "IP 风险查询的并发协程数",
 
     "_comment_retry": "重试策略配置",
